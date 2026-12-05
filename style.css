@@ -1,0 +1,22 @@
+.container{
+    display: flex;
+}
+
+#banner{
+    font-family: Arial;
+    padding: 10px;
+    justify-content: center;
+}
+
+nav a{
+    flex: 1;
+    padding: 10px;
+    justify-content: center;
+    margin: 0 10px 0 10px;
+    display: inline-block;
+}
+
+#main img{
+    width: 500px;
+    border-radius: 5px;
+}
