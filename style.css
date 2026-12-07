@@ -8,12 +8,19 @@
     justify-content: center;
 }
 
+nav{
+    background-color:crimson;
+}
+
 nav a{
     flex: 1;
     padding: 10px;
     justify-content: center;
     margin: 0 10px 0 10px;
     display: inline-block;
+    text-decoration: none;
+    color:floralwhite;
+    font-family: Helvetica;
 }
 
 #main img{
@@ -35,6 +42,26 @@ nav a{
 }
 
 #hk{
+    flex:1;
+}
+
+#pic{
+    flex:1;
     padding:20px;
-    height: 500px;
+    width: 100px;
+    border-radius: 20px;
+}
+
+#text{
+    flex:1;
+}
+
+#sub{
+    justify-content: center;
+    font-family: Arial;
+    padding:10px;
+}
+
+#hk2{
+    flex:1;
 }
