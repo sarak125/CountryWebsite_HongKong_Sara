@@ -10,10 +10,36 @@
             <a href = "food.html"> Food </a>
             <a href = "tourist.html"> Tourist Attractions </a>
         </nav>
+        
+        <div id="main1" class="container">
+            <div id="dimsum">
+            <img src="https://i.pinimg.com/736x/95/dc/2a/95dc2a35b2ac4827652ffd64dbdb96f6.jpg">
+            <p>People in Hong Kong eat Dim Sum (yum cha), a type of brunch that contains many small Chinese dishes, like steamed buns, dumplings, and fried snacks served in bamboo steamers. This is often paired with tea of any kind.</p>
+            </div>
+            <div id="streetcafe" class="dore">
+                <img src="https://i.pinimg.com/1200x/bb/10/d4/bb10d411a337b89bb9687a1345eacff4.jpg">
+                <img src="https://i.pinimg.com/1200x/7c/bd/af/7cbdaf88499d5920a44cd209c88bcd93.jpg">
+                <img src="https://i.pinimg.com/736x/7d/7f/50/7d7f50bdb2f89cec928bf55845bd8860.jpg">
+                <img src="https://i.pinimg.com/1200x/49/a4/40/49a4407261dceffd29d8fd3f014d0abf.jpg">
+                <p>They also eat street food, such as curry fish balls, egg waffles (gai daan jai), and rice noodle rolls (cheung fun). Roast meats (char siu) are also quite popular.</p>
+                <img src="https://i.pinimg.com/1200x/85/ec/a9/85eca9d47ec7783037a4ea01b156d825.jpg">
+                <img src="https://i.pinimg.com/736x/8e/a2/df/8ea2df667e1f4bd14af19b6a1f741299.jpg">
+                <img src="https://i.pinimg.com/736x/cb/23/42/cb2342cdc8b1d07c0249f04a6cabc26f.jpg">
+                <img src="https://i.pinimg.com/736x/03/25/7a/03257a29f39920e03b92a8e1e591d583.jpg">
+                <img src="https://i.pinimg.com/736x/ff/ac/ac/ffacac93ee56b13ea6f57d9de3ebaffe.jpg">
+                <p>Hong Kong-style cafes (cha chaan teng), which typically serve milk tea, iced lemon tea, pineapple bun (bo lo bao) with butter, deep-fried French toast with peanut butter and condensed milk, and thick milk-bread toast are eaten for breakfast.</p>
+            </div>
+        </div>
+        
 
         <style>
             .container{
                 display:flex;
+            }
+
+            body{
+                background-color: darkred;
+                font-size: 20px;
             }
             
             nav{
@@ -29,6 +55,38 @@
                 text-decoration: none;
                 color:floralwhite;
                 font-family: Helvetica;
+            }
+
+            #dimsum{
+                margin:20px;
+                padding: 10px;
+                flex-direction: column;
+                color:firebrick;
+                font-family: Arial;
+                border:solid 2px firebrick;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                background-color: antiquewhite;
+                flex:1;
+            }
+
+            #dimsum img{
+                width:250px;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #streetcafe{
+                padding:10px;
+                margin: 20px;
+                color:antiquewhite;
+                font-family: Arial;
+                flex:2;
+            }
+
+            #streetcafe img{
+                height:200px;
             }
         </style>
     </body>
