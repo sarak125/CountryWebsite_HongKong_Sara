@@ -87,28 +87,23 @@ nav a{
     justify-content: center;
     align-items: center; 
     border-radius: 10px;
-    background-color: crimson;
+    background-color: firebrick;
+    border: solid 2px antiquewhite;
 }
 
-#pic2 img{
+#pic2{
     flex:1;
-    width:500px;
     padding:20px;
     border-radius: 10px;
-    border:solid 2px white;
+    border:solid 1px antiquewhite;
     margin:20px;
     justify-content: center;
-    align-items: center;
 }
 
 #text2{
     flex:1;
-    font-size:50px;
+    font-size:33px;
     padding:20px;
     font-family:Arial;
     color:antiquewhite;
-}
-
-#video{
-    justify-content: center;
 }
