@@ -11,20 +11,35 @@
             <a href = "tourist.html"> Tourist Attractions </a>
         </nav>
         <div id="attract" class="container">
-            <div id="parks">
+            <div id="parks" class="mycontainer">
                 <h1>Disneyland</h1>
-                <img src="https://i.pinimg.com/736x/28/bf/b1/28bfb1b5d5121136703f8cbb3cdb291b.jpg">
+                <img src="https://i.pinimg.com/736x/28/bf/b1/28bfb1b5d5121136703f8cbb3cdb291b.jpg" class="image">
+                <div class="overlay">
+                    This is the entrance of Disneyland.
+                </div>
                 <img src="https://i.pinimg.com/736x/a4/19/c0/a419c0a0dd73d289636675923aacc823.jpg">
                 <h1>Ocean Park</h1>
                 <img src="https://i.pinimg.com/736x/f1/63/3b/f1633bd609d3f567fbe1ea4b2053e0c2.jpg">
+                <img src="https://cdn.i-scmp.com/sites/default/files/d8/images/methode/2020/05/16/922ca426-9676-11ea-ae0d-0e69ba128e68_image_hires_051215.JPG">
                 <p>When you go to Hong Kong, you can visit Disneyland and Ocean Park, two popular amusement parks with many rides to go on and shows to watch.</p>
             </div>
-            <div id="ferries">
+            <div id="peak">
                 <h1>Victoria Peak</h1>
                 <img src="https://i.pinimg.com/736x/67/bc/e8/67bce8ace0721d7e4e8f23ad6ec09468.jpg">
                 <img src="https://i.pinimg.com/736x/89/a8/24/89a8242ab15b948f4e9dd6a7faa5e38a.jpg">
-                <p>There is also Victoria Peak, where you can take a tram up and see the city skyline. You can ride ferries, such as the Star Ferry within Victoria Harbor and also visit the Big Buddha.</p>
+                <p>There is also Victoria Peak, where you can take a tram up and see the city skyline.</p>
+                 <h1>Victoria Harbor</h1>
+                <img src="https://www.revigorate.com/images/victoria-harbour-and-hong-kong-skyline-china.jpg">
+                <img src="https://media.cntraveler.com/photos/53e2d73bc2d3f39d36104a12/16:9/w_2560%2Cc_limit/hong-kong-star-ferry.jpg">
+                <p>You can ride ferries, such as the Star Ferry within Victoria Harbor and also visit the Big Buddha.</p>
             </div>
+        </div>
+
+        <div id="ferries">
+            <h1>Victoria Harbor</h1>
+            <img src="https://www.revigorate.com/images/victoria-harbour-and-hong-kong-skyline-china.jpg">
+            <img src="https://media.cntraveler.com/photos/53e2d73bc2d3f39d36104a12/16:9/w_2560%2Cc_limit/hong-kong-star-ferry.jpg">
+            <p>You can ride ferries, such as the Star Ferry within Victoria Harbor and also visit the Big Buddha.</p>
         </div>
 
         <style>
@@ -56,21 +71,60 @@
             #parks{
                 padding: 10px;
                 margin:20px;
+                text-align: center;
             }
 
             #parks img{
-                height:220px;
+                height:400px;
+            }
+
+            .mycontainer{
+                position: relative;
+                width: 50%;
+                max-width: 300px;
+            }
+
+            .overlay{
+                position: absolute;
+                bottom: 0;
+                background: rgb(0, 0, 0);
+                background: rgba(0, 0, 0, 0.5);
+                color: #f1f1f1;
+                width: 100%;
+                transition: .5s ease;
+                opacity:0;
+                color: white;
+                font-size: 20px;
+                padding: 20px;
+                text-align: center;
+            }
+
+            .mycontainer:hover .overlay{
+                opacity: 1;
+            }
+
+            #peak{
+                padding:10px;
+                margin:20px;
+                text-align: center;
+            }
+
+            #peak img{
+                height:350px;
+                justify-content: center;
+                align-items: center;
             }
 
             #ferries{
                 padding:10px;
                 margin:20px;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
             }
 
             #ferries img{
-                height:230px;
-                justify-content: center;
-                align-items: center;
+                height:400px;
             }
         </style>
     </body>
