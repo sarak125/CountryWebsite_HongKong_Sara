@@ -8,11 +8,11 @@
         </div>
         
         <nav class="container">
-            <a href = "index.html"> Home </a>
-            <a href = "history.html"> History </a>
-            <a href = "culture.html"> Culture </a>
-            <a href = "food.html"> Food </a>
-            <a href = "tourist.html"> Tourist Attractions </a>
+            <a href = "index.html" class="current"> Home </a>
+            <a href = "history.html" class="current"> History </a>
+            <a href = "culture.html" class="current"> Culture </a>
+            <a href = "food.html" class="current"> Food </a>
+            <a href = "tourist.html" class="current"> Tourist Attractions </a>
         </nav>
         <div id="attract" class="container">
             <div id="parks">
@@ -59,7 +59,9 @@
                 font-family: "Lucida Handwriting";
                 justify-content: center;
                 font-size: 40px;
-                background-image: url("https://i.pinimg.com/1200x/c2/ec/c9/c2ecc90f388524fd64bf5d3db01af949.jpg");
+                color:rgb(186, 0, 118);
+                text-shadow: 2px 3px magenta;
+                background-image: url("https://i.pinimg.com/736x/7c/db/c9/7cdbc95d5c9f204db902fafb5526330b.jpg");
             }
             
             nav{
@@ -78,6 +80,10 @@
                 text-align: center;
             }
 
+            .current:hover{
+                background-color: firebrick;
+            }
+
             #parks{
                 padding: 10px;
                 margin:20px;
@@ -88,6 +94,7 @@
                 justify-content: center;
                 align-items: center;
                 background-color: antiquewhite;
+                font-size: 20px;
             }
 
             #parks img{
@@ -104,6 +111,7 @@
                 justify-content: center;
                 align-items: center;
                 background-color: antiquewhite;
+                font-size:20px;
             }
 
             #peak img{
@@ -118,17 +126,45 @@
                 justify-content: center;
                 align-items: center;
                 text-align: center;
-                color:firebrick;
-                border:solid 2px firebrick;
+                color:antiquewhite;
+                border:solid 2px antiquewhite;
                 border-radius: 10px;
                 justify-content: center;
                 align-items: center;
-                background-color: antiquewhite;
+                background-color: firebrick;
+                font-size:20px;
             }
 
             #buddha img{
                 height:400px;
             }
+
+            img{
+                filter:grayscale(90%);
+                transition: 0.5s;
+            }
+
+            img:hover{
+                filter:none;
+                transition:0.5s;
+            }
+
+            #banner{
+  color: #ffff;
+  text-align: center;
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #f3caca, 0 0 20px #f3caca, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+  }
+  to {
+    text-shadow: 0 0 20px #f3caca, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+  }
+}
         </style>
     </body>
 </html>

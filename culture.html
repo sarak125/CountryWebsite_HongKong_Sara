@@ -7,11 +7,11 @@
             <h1> Culture </h1>
         </div>
         <nav class="container">
-            <a href = "index.html"> Home </a>
-            <a href = "history.html"> History </a>
-            <a href = "culture.html"> Culture </a>
-            <a href = "food.html"> Food </a>
-            <a href = "tourist.html"> Tourist Attractions </a>
+            <a href = "index.html" class="current"> Home </a>
+            <a href = "history.html" class="current"> History </a>
+            <a href = "culture.html" class="current"> Culture </a>
+            <a href = "food.html" class="current"> Food </a>
+            <a href = "tourist.html" class="current"> Tourist Attractions </a>
         </nav>
 
         <div id="langpop" class="container">
@@ -21,14 +21,15 @@
             </div>
             <div class="card">
                 <img src="https://variety.com/wp-content/uploads/2017/02/tvb-logo.jpg">
-                <p>TVB, a broadcasting company, is a popular television network in Hong Kong that displays many Cantonese dramas and shows. It offers different channels, like TVB Jade (displays Cantonese shows) and TVB Pearl (displays English shows). </p>
+                <p>TVB, a broadcasting company, is a popular television network in Hong Kong that displays many Cantonese dramas and shows. It offers different channels, like TVB Jade (Cantonese shows) and TVB Pearl (English shows). </p>
             </div>
         </div>
                
         <div id="pop" class="container">
             <div class="card2">
                 <img src="https://s.yimg.com/lo/mysterio/api/de5128ea68bcd61bcaae56eb9f439c5f57b009a09106892f08466addec6e0e1f/lightyear_networkapi/resizefill_w700_h473%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fybrand.cinema.com.my%2F99b470c14b03db5bec2348926cbb6487">
-                <p>Hong Kong has their own genre of pop music called Cantopop. Cantopop blends Western pop styles with lyrics sung in Cantonese. The Four Heavenly Kings of Cantopop are four Hong Kong male pop stars that dominated Cantopop in the 1990s. Their names are Jacky Cheung, Andy Lau, Leon Lai, and Aaron Kwok. </p>
+                <p>Hong Kong has their own genre of pop music called Cantopop. Cantopop blends Western pop styles with lyrics sung in Cantonese. 
+                    These four Hong Kong pop stars, also known as the Four Heavenly Kings of Cantopop, dominated the industry in the 1990s. They were Jacky Cheung, Leon Lai, Andy Lau, and Aaron Kwok. </p>
             </div>
             <div class="card2">
                 <img src="https://i.pinimg.com/1200x/a2/af/14/a2af144f68aef8382378d107fd4e2302.jpg">
@@ -44,13 +45,16 @@
             body{
                 background-color: darkred;
                 font-family: Arial;
-                color:indianred;
+                color:firebrick;
             }
 
             #banner{
                 font-family: "Lucida Handwriting";
                 justify-content: center;
                 font-size: 40px;
+                color:rgb(186, 0, 118);
+                text-shadow: 2px 3px magenta;
+                background-image: url("https://i.pinimg.com/736x/7c/db/c9/7cdbc95d5c9f204db902fafb5526330b.jpg");
             }
             
             nav{
@@ -69,6 +73,10 @@
                 text-align: center;
             }
 
+            .current:hover{
+                background-color: firebrick;
+            }
+
             .card{
                 flex:1;
                 margin:20px;
@@ -79,7 +87,7 @@
                 align-items: center;
                 text-align: center;
                 background-color: antiquewhite;
-                font-size: 20px;
+                font-size: 25px;
             }
 
             #langpop img{
@@ -98,7 +106,7 @@
                 align-items: center;
                 text-align: center;
                 background-color: antiquewhite;
-                font-size: 20px;
+                font-size: 25px;
             }
 
             #pop img{
@@ -106,6 +114,23 @@
                 border-radius:10px;
                 padding:20px;
             }
+
+            #banner{
+  color: #ffff;
+  text-align: center;
+  -webkit-animation: glow 1s ease-in-out infinite alternate;
+  -moz-animation: glow 1s ease-in-out infinite alternate;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes glow {
+  from {
+    text-shadow: 0 0 10px #f3caca, 0 0 20px #f3caca, 0 0 30px #e60073, 0 0 40px #e60073, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+  }
+  to {
+    text-shadow: 0 0 20px #f3caca, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+  }
+}
         </style>
     </body>
 </html>
