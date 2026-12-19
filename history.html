@@ -11,10 +11,24 @@
             <a href = "tourist.html"> Tourist Attractions </a>
         </nav>
 
-        <div id="history" class="container">
-            <p> Hong Kong was under British rule for 156 years until it was given back to China on July 1st, 1997. Hong Kong Island was given to Britain after the first Opium War, where China surrendered. <br> 
-                After the second Opium War, China ceded Kowloon, a part of Hong Kong, to Britain. In 1898, Britain negotiated with China for a time lease of 99 years for new territories. <br>
-                Hong Kong would be Britain’s last major territory until 1997. </p>
+        <div id="britain" class="container">
+            <div id="image">
+                <img src="https://preview.redd.it/map-of-british-hong-kong-before-30-june-1997-v0-axbev27tbge31.jpg?width=1080&crop=smart&auto=webp&s=311d6fe83e81e1cd6ab018f2c6547fb43942038d">
+            </div>
+            <div id="text">
+                <p> Hong Kong was under British rule for 156 years until it was given back to China on July 1st, 1997. Hong Kong Island was given to Britain after the first Opium War, where China surrendered.
+                After the second Opium War, China ceded Kowloon, a part of Hong Kong, to Britain.</p>
+            </div>
+        </div>
+
+        <div id="china" class="container">
+            <div id="text2">
+                <p>In 1898, Britain negotiated with China for a time lease of 99 years for new territories.
+               Hong Kong would be Britain’s last major territory until 1997, when they gave Hong Kong back to China on July 1st.</p>
+            </div>
+            <div id="img2">
+                <img src="https://s.abcnews.com/images/International/hong-kong-handover-ceremony-gty-ps-180628_hpMain.jpg">
+            </div>
         </div>
         
         <style>
@@ -41,6 +55,65 @@
                 text-decoration: none;
                 color:floralwhite;
                 font-family: Helvetica;
+                text-align: center;
+            }
+
+            #britain{
+                margin:20px;
+                padding: 10px;
+                color:antiquewhite;
+                font-family: Arial;
+                border:solid 2px antiquewhite;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                background-color: firebrick;
+            }
+
+            #image img{
+                flex:1;
+                padding:20px;
+                height: 400px;
+                border-radius: 20px;
+                margin:20px;
+                border:solid 1px antiquewhite;
+                border-width: 2px;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #text{
+                flex:1;
+                font-size:33px;
+            }
+
+            #china{
+                margin:20px;
+                padding: 10px;
+                color:indianred;
+                font-family: Arial;
+                border:solid 2px firebrick;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                background-color: antiquewhite;
+            }
+
+            #text2{
+                flex:1;
+                font-size: 33px;
+            }
+
+            #img2 img{
+                flex:1;
+                padding:20px;
+                height: 400px;
+                border-radius: 20px;
+                margin:20px;
+                border:solid 1px indianred;
+                border-width: 2px;
+                justify-content: center;
+                align-items: center;
             }
         </style>
     </body>

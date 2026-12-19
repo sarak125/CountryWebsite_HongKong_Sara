@@ -10,18 +10,28 @@
             <a href = "food.html"> Food </a>
             <a href = "tourist.html"> Tourist Attractions </a>
         </nav>
-        <div id="language" class="container">
-            <p>People in Hong Kong speak Cantonese and English, contrary to people from mainland China who primarily speak Mandarin.</p>
+
+        <div id="langpop" class="container">
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/76/fb/04/76fb048534b3c2b01237eaf95a06a76a.jpg">
+                <p>People in Hong Kong speak Cantonese and English, contrary to people from mainland China who primarily speak Mandarin. People in Hong Kong also write in Traditional Chinese, compared to people in mainland China who write in Simplified Chinese. </p>
+            </div>
+            <div class="card">
+                <img src="https://variety.com/wp-content/uploads/2017/02/tvb-logo.jpg">
+                <p>TVB, a broadcasting company, is a popular television network in Hong Kong that displays many Cantonese dramas and shows. It offers different channels, like TVB Jade (displays Cantonese shows) and TVB Pearl (displays English shows). </p>
+            </div>
         </div>
                
-        <div id="celebrations" class="container">
-            <p>They have their celebrations, like Lunar New Year and the Dragon Boat Festival. TVB, a broadcasting company, is a popular network in Hong Kong that displays many Cantonese dramas and shows.</p>
+        <div id="pop" class="container">
+            <div class="card2">
+                <img src="https://s.yimg.com/lo/mysterio/api/de5128ea68bcd61bcaae56eb9f439c5f57b009a09106892f08466addec6e0e1f/lightyear_networkapi/resizefill_w700_h473%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fybrand.cinema.com.my%2F99b470c14b03db5bec2348926cbb6487">
+                <p>Hong Kong has their own genre of pop music called Cantopop. Cantopop blends Western pop styles with lyrics sung in Cantonese. The Four Heavenly Kings of Cantopop are four Hong Kong male pop stars that dominated Cantopop in the 1990s. Their names are Jacky Cheung, Andy Lau, Leon Lai, and Aaron Kwok. </p>
+            </div>
+            <div class="card2">
+                <img src="https://i.pinimg.com/1200x/a2/af/14/a2af144f68aef8382378d107fd4e2302.jpg">
+                <p>Public transportation is a big part of the culture, which includes the MTR (Mass Transit Railway), ferries, and their double-decker buses and trams. They use a designated Octopus Card for public transportation.</p>
+            </div>
         </div>
-
-        <div id="transport" class="container">
-            <p>Public transportation is a big part of the culture, which includes the MTR (Mass Transit Railway), ferries, and their double-decker buses and trams. They use a designated Octopus Card for public transport.</p>
-        </div>
-        
 
         <style>
             .container{
@@ -31,7 +41,7 @@
             body{
                 background-color: darkred;
                 font-family: Arial;
-                color:antiquewhite;
+                color:indianred;
             }
             
             nav{
@@ -47,6 +57,45 @@
                 text-decoration: none;
                 color:floralwhite;
                 font-family: Helvetica;
+                text-align: center;
+            }
+
+            .card{
+                flex:1;
+                margin:20px;
+                padding:20px;
+                border:solid 2px firebrick;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                background-color: antiquewhite;
+                font-size: 20px;
+            }
+
+            #langpop img{
+                width:80%;
+                border-radius:10px;
+                padding:20px;
+            }
+
+            .card2{
+                flex:1;
+                margin:20px;
+                padding:20px;
+                border:solid 2px firebrick;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                background-color: antiquewhite;
+                font-size: 20px;
+            }
+
+            #pop img{
+                width:80%;
+                border-radius:10px;
+                padding:20px;
             }
         </style>
     </body>
